@@ -87,7 +87,7 @@ const FAQ = [
   ['Moje dítě má alergii nebo dietu. Jde to?', 'Ano. Stravu domlouváme s restaurací a vždy ji vyřešíme individuálně. Stačí to uvést v přihlášce, případně nám napsat.'],
   ['Kdo na děti dohlíží?', 'Pedagogický dozor a kvalifikovaný zdravotník zotavovacích akcí po celý turnus.'],
   ['Jak se přihlásit a zaplatit?', 'Vyplníte on-line přihlášku. Na e-mail vám přijdou platební údaje i QR kód pro platbu.'],
-  ['Vystavíte potvrzení pro zaměstnavatele nebo pojišťovnu?', 'Ano. Po zaplacení vám na požádání vystavíme potvrzení o úhradě tábora, které můžete využít u zaměstnavatele nebo zdravotní pojišťovny.'],
+  ['Vystavíte potvrzení pro zaměstnavatele nebo pojišťovnu?', 'Ano. Potvrzení o účasti a úhradě tábora vám na požádání vystavíme po skončení tábora. Můžete ho využít u zaměstnavatele nebo zdravotní pojišťovny.'],
   ['Co když dítě onemocní?', 'S lékařským potvrzením vracíme 60 % ceny bez ohledu na termín. Podrobnosti jsou ve storno podmínkách.'],
   ['Co si dítě vezme s sebou?', 'Sportovní oblečení a obuv ven, přezůvky do tělocvičny, láhev na pití, kšiltovku, opalovací krém, pláštěnku a kopii kartičky pojišťovny.']
 ];
