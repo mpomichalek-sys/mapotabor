@@ -1,0 +1,67 @@
+:root{color-scheme:light;--papir:#FFF8EE;--mriz:#EADBC6;--oranz:#FFBD59;--svetla:#FFD9A0;--cihla:#90403C;--tyrkys:#7FCFCB;--ink:#1d1a17;--seda:#b5aea6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;color:var(--ink);font:16px/1.55 Quicksand,system-ui,sans-serif;font-weight:600;overflow-x:clip;background-color:var(--papir);background-image:linear-gradient(var(--mriz) 1px,transparent 1px),linear-gradient(90deg,var(--mriz) 1px,transparent 1px);background-size:34px 34px}
+img{max-width:100%;display:block}
+a{color:var(--cihla)}
+h1,h2,h3{margin:0;line-height:1.05}
+.ruka{font-family:"Caveat Brush",cursive;font-weight:400}
+.spartan{font-family:"League Spartan",sans-serif}
+[data-d]{display:block;color:var(--seda)}
+[data-d=hvezda]{color:var(--tyrkys)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 18px}
+.cta{display:inline-flex;align-items:center;gap:.5em;min-height:46px;padding:.6em 1.3em;border-radius:999px;background:var(--cihla);color:#fff;text-decoration:none;font-family:"League Spartan",sans-serif;font-weight:700;font-size:17px;transition:transform .2s}
+.cta:hover{transform:translateY(-2px) rotate(-1deg)}
+.cta:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--tyrkys);outline-offset:3px}
+/* stav přihlášek */
+[data-stav]{display:grid;gap:.4em;justify-items:start}
+[data-stav] strong{font-family:"League Spartan",sans-serif;font-size:clamp(22px,3vw,30px);color:var(--cihla);line-height:1.1}
+[data-stav] .cta{margin-top:.5em}
+/* odpočet */
+[data-odpocet]{display:flex;flex-wrap:wrap;gap:10px}
+[data-odpocet] div{background:#fff;border-radius:14px;padding:8px 12px;min-width:72px;text-align:center;box-shadow:0 3px 0 rgba(144,64,60,.18)}
+[data-odpocet] b{display:block;font:700 32px/1 "League Spartan",sans-serif;color:var(--cihla)}
+[data-odpocet] small{font-size:13px}
+[data-odpocet] p{flex-basis:100%;margin:2px 0 0;font-size:14px}
+/* den */
+.den-casy{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.den-casy button{font:700 16px "League Spartan",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--cihla);background:#fff;color:var(--cihla);cursor:pointer}
+.den-casy [aria-selected=true]{background:var(--cihla);color:#fff}
+.den-detail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center;animation:fade .35s}
+.den-detail img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.den-detail b{font:700 40px "League Spartan",sans-serif;color:var(--cihla)}
+.den-detail h3{font-size:26px;margin:.2em 0}
+@media(max-width:640px){.den-detail{grid-template-columns:1fr}}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+/* faq */
+#faq details{background:#fff;border-radius:14px;margin-bottom:10px;box-shadow:0 3px 0 rgba(144,64,60,.15)}
+#faq summary{cursor:pointer;padding:14px 48px 14px 18px;font:700 18px "League Spartan",sans-serif;color:var(--cihla);list-style:none;position:relative;min-height:44px}
+#faq summary::after{content:"+";position:absolute;right:18px;top:8px;font-size:30px;line-height:1;transition:transform .25s}
+#faq details[open] summary::after{transform:rotate(45deg)}
+#faq p{margin:0;padding:0 18px 16px}
+/* aktuality */
+#aktuality{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+#aktuality article{background:#fff;border-radius:14px;padding:16px 18px}
+#aktuality time{font-size:14px;color:var(--cihla)}
+#aktuality h3{font:700 20px "League Spartan",sans-serif;margin:.25em 0}
+#aktuality p{margin:0}
+/* galerie */
+#fotky{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
+#fotky figure{margin:0}
+#fotky button{padding:0;border:0;background:none;cursor:zoom-in;display:block;width:100%}
+#fotky img{aspect-ratio:1;object-fit:cover;width:100%;border-radius:10px;transition:transform .25s}
+#fotky button:hover img{transform:scale(1.04)}
+#fotky figcaption{font-size:14px;padding-top:4px}
+.lb{position:fixed;inset:0;background:rgba(29,26,23,.88);display:flex;align-items:center;justify-content:center;gap:10px;z-index:99;padding:16px}
+.lb[hidden]{display:none}
+.lb figure{margin:0;max-width:min(900px,80vw);color:#fff;text-align:center}
+.lb img{max-height:78vh;margin:auto;border-radius:10px}
+.lb button{background:var(--oranz);border:0;border-radius:50%;width:48px;height:48px;font-size:28px;cursor:pointer;color:var(--ink);flex:none}
+.lb-x{position:absolute;top:14px;right:14px}
+/* animace */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+.plav{animation:plav 6s ease-in-out infinite}
+@keyframes plav{50%{transform:translateY(-10px) rotate(6deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+.ukazka{font-size:13px;opacity:.75;margin-top:8px}
