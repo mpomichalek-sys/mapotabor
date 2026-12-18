@@ -84,9 +84,10 @@ if (den) {
 const FAQ = [
   ['Od kolika do kolika tábor je?', 'Pondělí až pátek od 8:00 do 16:00, děti můžete vyzvednout i dřív.'],
   ['Pro jak staré děti je tábor?', 'Pro děti od 6 do 12 let.'],
-  ['Co je v ceně 3 900 Kč?', 'Oběd, svačiny, pitný režim, odměny, vstupy a jízdné na výlety.'],
+  ['Moje dítě má alergii nebo dietu. Jde to?', 'Ano. Stravu domlouváme s restaurací a vždy ji vyřešíme individuálně. Stačí to uvést v přihlášce, případně nám napsat.'],
   ['Kdo na děti dohlíží?', 'Pedagogický dozor a kvalifikovaný zdravotník zotavovacích akcí po celý turnus.'],
   ['Jak se přihlásit a zaplatit?', 'Vyplníte on-line přihlášku. Na e-mail vám přijdou platební údaje i QR kód pro platbu.'],
+  ['Vystavíte potvrzení pro zaměstnavatele nebo pojišťovnu?', 'Ano. Po zaplacení vám na požádání vystavíme potvrzení o úhradě tábora, které můžete využít u zaměstnavatele nebo zdravotní pojišťovny.'],
   ['Co když dítě onemocní?', 'S lékařským potvrzením vracíme 60 % ceny bez ohledu na termín. Podrobnosti jsou ve storno podmínkách.'],
   ['Co si dítě vezme s sebou?', 'Sportovní oblečení a obuv ven, přezůvky do tělocvičny, láhev na pití, kšiltovku, opalovací krém, pláštěnku a kopii kartičky pojišťovny.']
 ];

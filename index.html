@@ -97,6 +97,9 @@ section{padding:34px 0}
 footer{padding-bottom:110px}
 }
 #form-box iframe{width:100%;height:2600px;border:0;display:block}
+.vedouci{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:34px;align-items:center;max-width:860px}
+.vedouci .pol{position:relative;margin:0;width:auto}.vedouci .pol img{aspect-ratio:358/402;object-position:top}
+@media(max-width:640px){.vedouci{grid-template-columns:1fr;gap:20px}.vedouci .pol{max-width:260px;margin:auto}}
 </style>
 </head>
 <body>
@@ -126,7 +129,7 @@ footer{padding-bottom:110px}
   <div class="trojice">
     <figure class="pol reveal" style="transform:rotate(-2deg)"><img src="foto/hry.jpg" alt=""><span>Sportovní hry</span><p>Fotbal, házená, florbal, volejbal, basketbal a jiné.</p></figure>
     <figure class="pol reveal" style="transform:rotate(1.5deg)"><img src="foto/vylety.jpg" alt=""><span>Výlety</span><p>Do blízkého okolí: aquapark, jump arena, koloběžky.</p></figure>
-    <figure class="pol reveal" style="transform:rotate(-1deg)"><img src="foto/kostky.jpg" alt=""><span>Netradiční aktivity</span><p>Hýbeme se, hrajeme si i přemýšlíme.</p></figure>
+    <figure class="pol reveal" style="transform:rotate(-1deg)"><img src="foto/kostky.jpg" alt=""><span>Netradiční aktivity</span><p>Stavění z kostek, šipky, hry na postřeh nebo stezka v lese.</p></figure>
   </div>
   <div class="dva" style="margin-top:44px">
     <div class="papir reveal"><h3 class="ruka" style="font-size:34px">Informace</h3>
@@ -141,6 +144,14 @@ footer{padding-bottom:110px}
 <section id="den-sekce"><div class="wrap">
   <h2 class="h2 reveal">Jeden den na táboře</h2><p class="sub reveal">klikněte na čas a uvidíte, co se zrovna děje</p>
   <div id="den" class="papir reveal"></div>
+</div></section>
+
+<section id="kdo"><div class="wrap">
+  <h2 class="h2 reveal">Kdo tábor vede</h2><p class="sub reveal">s kým bude vaše dítě celý týden</p>
+  <div class="vedouci reveal">
+    <figure class="pol" style="transform:rotate(-3deg)"><img src="foto/martin.jpg" alt="Mgr. Martin Pomichálek" loading="lazy"><figcaption>Martin</figcaption></figure>
+    <div class="papir"><h3 class="ruka" style="font-size:34px">Ahoj, jsem Martin!</h3><p>Učím tělocvik a trénuji házenou. Tábor pořádám už třetím rokem a chci, aby se děti celý týden hýbaly, smály se a našly si nové kamarády.</p><p><b>Mgr. Martin Pomichálek</b>, pořadatel a hlavní vedoucí</p></div>
+  </div>
 </div></section>
 
 <section id="cenik"><div class="wrap dva">
@@ -181,6 +192,6 @@ footer{padding-bottom:110px}
 </div></section>
 <footer>MAPO tábor · Frýdek-Místek · těšíme se na vás!</footer>
 <div class="lista"><span><b>3 900 Kč</b><small>2.–6. 8. 2027</small></span><a class="cta" data-prihlaska href="#prihlaska">Přihlásit dítě</a></div>
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>
