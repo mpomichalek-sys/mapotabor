@@ -1,7 +1,7 @@
 :root{color-scheme:light;--papir:#FFF8EE;--mriz:#EADBC6;--oranz:#FFBD59;--svetla:#FFD9A0;--cihla:#90403C;--tyrkys:#7FCFCB;--ink:#1d1a17;--seda:#b5aea6}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;color:var(--ink);font:16px/1.55 Quicksand,system-ui,sans-serif;font-weight:600;overflow-x:clip;background-color:var(--papir);background-image:url(foto/kresby.png);background-size:600px 600px}
+body{margin:0;color:var(--ink);font:16px/1.55 Quicksand,system-ui,sans-serif;font-weight:600;overflow-x:clip;background-color:var(--papir);background-image:url(foto/kresby.png),linear-gradient(var(--mriz) 1px,transparent 1px),linear-gradient(90deg,var(--mriz) 1px,transparent 1px);background-size:600px 600px,34px 34px,34px 34px}
 img{max-width:100%;display:block}
 a{color:var(--cihla)}
 h1,h2,h3{margin:0;line-height:1.05}
