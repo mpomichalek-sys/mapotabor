@@ -54,6 +54,7 @@ if ($('[data-odpocet]')) { tik(); setInterval(tik, 1000); }
 
 /* Vložený Google formulář (jen když jsou přihlášky otevřené) */
 const fb = $('#form-box');
+if (fb && st.k === 'otevreno') fb.closest('section').hidden = false;
 if (fb && st.k === 'otevreno') fb.innerHTML = '<iframe src="https://docs.google.com/forms/d/12cNbmtTPEBEr1Wxe8ln90fNF4uAyoBJtdddsubmTEP4/viewform?embedded=true" title="Přihláška na tábor" loading="lazy">Načítání…</iframe><p class="ukazka">Formulář se nenačetl? <a href="' + FORM + '" target="_blank" rel="noopener">Otevřít přihlášku v novém okně</a></p>';
 else if (fb && st.k !== 'brzy') fb.innerHTML = '<p>Přihlášky jsou pro letošní rok uzavřené.</p>';
 
